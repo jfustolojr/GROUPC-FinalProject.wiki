@@ -22,3 +22,5 @@ The following steps will configure networking settings on both the WAN and LAN n
     * Hit enter (none) to disable IPv6 addressing
     * Enter "n" to disable the firewall's DHCP server.
     * Enter "n" to keep the Web Interface as HTTPS
+## Routing
+The rest of the firewall's configuration can and should be performed using the web interface. During the LAN interface setup, a message should display showing the IP to use to connect to the web portal (should be the same as your LAN IP address). Using a web browser on another system (WIN10-WKS), access this IP and log in with the default credentials ```pfsense:pfsense```
