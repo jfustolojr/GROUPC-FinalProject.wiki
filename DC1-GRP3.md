@@ -1,5 +1,11 @@
 ## Set up
 
+### Important things to remember
+
+Make sure to add computer to the proper LAN!
+
+Change the name of the computer before making it a domain controller!
+
 ### Networking
 
 I used sconfig to configure networking.
