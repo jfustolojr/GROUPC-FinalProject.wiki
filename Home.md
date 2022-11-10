@@ -4,5 +4,5 @@ Welcome to the GROUPC-FinalProject wiki!
 
 ### Usernames and Passwords for Computer Accounts
 
-Win-Core: User=admin Pass=Admin321!
+DC1-GRP3: User=admin Pass=Admin321!
 
