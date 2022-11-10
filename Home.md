@@ -12,3 +12,4 @@ MGMT1-GRP3: User=Administrator Pass=Admin321!
 
 pfSense: User=admin Pass=D3ploy3r
 
+Util-GRP3: User=grp3 Pass=Admin321!
