@@ -6,3 +6,5 @@ Welcome to the GROUPC-FinalProject wiki!
 
 DC1-GRP3: User=admin Pass=Admin321!
 
+pfSense: User=admin Pass=D3ploy3r
+
