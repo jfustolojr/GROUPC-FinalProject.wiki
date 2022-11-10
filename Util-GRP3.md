@@ -48,4 +48,5 @@ Use nmtui for network setup
 
 Change system hostname in nmtui as well, then quit nmtui
 
+Just to be safe, throw a 'systemctl restart network' in there for good measure
 
