@@ -23,4 +23,11 @@ The following steps will configure networking settings on both the WAN and LAN n
     * Enter "n" to disable the firewall's DHCP server.
     * Enter "n" to keep the Web Interface as HTTPS
 ## Routing
-The rest of the firewall's configuration can and should be performed using the web interface. During the LAN interface setup, a message should display showing the IP to use to connect to the web portal (should be the same as your LAN IP address). Using a web browser on another system (WIN10-WKS), access this IP and log in with the default credentials ```admin:pfsense```
+The rest of the firewall's configuration can and should be performed using the web interface. During the LAN interface setup, a message should display showing the IP to use to connect to the web portal (should be the same as your LAN IP address). Using a web browser on another system ([WIN10-WKS](https://github.com/jfustolojr/GROUPC-FinalProject/wiki/Win10)), access this IP and log in with the default credentials ```admin:pfsense```
+
+Then, make the following configuration changes:
+* Select the text to change the default password, and set a new password.
+* Select System > General Setup to configure and forward DNS requests.
+  * Set the DNS Server to the WAN gateway: ```10.0.17.2```
+
+That's all! The routing is actually set by default where anything that isn't in the 172.16.1.0 or 10.0.17.0 networks is sent to the upstream gateway at 10.0.17.2.
