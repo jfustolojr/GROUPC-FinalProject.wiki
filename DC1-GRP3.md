@@ -12,7 +12,7 @@ I used sconfig to configure networking.
 
 4. Select S for static
 
-5. 10.0.17.52/24
+5. 172.16.1.12/24
 
 6. confirm and return to command line
 
