@@ -10,3 +10,9 @@ This machine was used to configure the Firewall via the web interface so it need
     * Default Gateway: ```172.16.1.2```
     * DNS Server: ```172.16.1.2```
 4. Revisit the [Firewall Configuration Page](https://github.com/jfustolojr/GROUPC-FinalProject/wiki/FW-GRP3) to finish routing configuration.
+### Joining the Domain
+For this computer, we can join the domain using a PowerShell one-liner:
+```powershell
+Add-Computer -DomainName Domain01 -Restart
+```
+All that is needed after running this is to provide the Domain Admin credentials.
