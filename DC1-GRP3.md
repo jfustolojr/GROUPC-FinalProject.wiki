@@ -28,14 +28,32 @@ I used sconfig to configure networking.
 
 1. Enter Powershell
 
-> Powershell
+```powershell
+Powershell
+```
 
 2. Install ADDS Services
 
-> Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
+```powershell
+Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
+```
 
 3. Install the AD Forest 
 
-> Install-ADDSForest -DomainName GRP3.local
+```powershell
+Install-ADDSForest -DomainName GRP3.local
+```
 
+### Domain Admin
 
+1. Create a new AD User
+
+```powershell
+New-ADUser -Name DA-GRP3 -AccountPassword (Read-Host -AsSecureString "AccountPassword") -Enabled $true
+```
+
+2. Add user to Domain Admins
+
+```powershell
+Add-ADGroupMember -Identity "Domain Admins" -Members DA-GRP3\
+```
