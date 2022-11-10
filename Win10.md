@@ -13,6 +13,6 @@ This machine was used to configure the Firewall via the web interface so it need
 ### Joining the Domain
 For this computer, we can join the domain using a PowerShell one-liner:
 ```powershell
-Add-Computer -DomainName Domain01 -Restart
+Add-Computer -DomainName GRP3.local -Restart
 ```
 All that is needed after running this is to provide the Domain Admin credentials.
