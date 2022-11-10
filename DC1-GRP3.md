@@ -30,4 +30,6 @@ I used sconfig to configure networking.
 
 3. Install the AD Forest 
 
-> Install-ADDSForest -DomainName *domain_name*
+> Install-ADDSForest -DomainName GRP3.local
+
+
