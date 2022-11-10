@@ -9,4 +9,4 @@ This machine was used to configure the Firewall via the web interface so it need
     * Subnet Mask: ```255.255.255.0```
     * Default Gateway: ```172.16.1.2```
     * DNS Server: ```172.16.1.2```
-4. Revisit the (Firewall Configuration Page)[https://github.com/jfustolojr/GROUPC-FinalProject/wiki/FW1] to finish routing configuration.
+4. Revisit the [Firewall Configuration Page](https://github.com/jfustolojr/GROUPC-FinalProject/wiki/FW1) to finish routing configuration.
