@@ -29,5 +29,8 @@ Then, make the following configuration changes:
 * Select the text to change the default password, and set a new password.
 * Select System > General Setup to configure and forward DNS requests.
   * Set the DNS Server to the WAN gateway: ```10.0.17.2```
+  * Also, set the Hostname and Domain while on this page:
+    * Hostname: ```FW-GRP3```
+    * Domain: ```GRP3.local```
 
 That's all! The routing is actually set by default where anything that isn't in the 172.16.1.0 or 10.0.17.0 networks is sent to the upstream gateway at 10.0.17.2.
