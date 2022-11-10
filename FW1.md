@@ -16,7 +16,7 @@ The following steps will configure networking settings on both the WAN and LAN n
     * Enter "n" to keep the Web Interface as HTTPS
 2. Select 2 again to set the LAN interface IP address
     * Select 2 to set the LAN interface
-    * Set the IP to the provided LAN IP assignment: ```172.16.1.2```
+    * Set the IP to the provided LAN IP assignment: ```10.0.17.51```
     * Set the subnet bit count based on the subnet mask: ```24```
     * Hit enter (none) because we are configuring the LAN
     * Hit enter (none) to disable IPv6 addressing
