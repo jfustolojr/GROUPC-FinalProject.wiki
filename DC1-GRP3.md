@@ -8,13 +8,13 @@ I used sconfig to configure networking.
 
 2. type '8' for network settings
 
-2a. Select 1 for the Network Adapter
+3. Select 1 for the Network Adapter
 
-2b. Select S for static
+4. Select S for static
 
-3. 10.0.17.52/24
+5. 10.0.17.52/24
 
-4. confirm and return to command line
+6. confirm and return to command line
 
 ***
 
