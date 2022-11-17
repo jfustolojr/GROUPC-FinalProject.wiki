@@ -17,3 +17,5 @@ FW-GRP3: User=admin Pass=D3ploy3r
 UTIL-GRP3: User=grp3 Pass=Admin321!
 
 DHCP1/2-GRP3: User=grp3 Pass=Admin321!
+
+MGMT2-GRP3: User=grp3 Pass=Admin321!
