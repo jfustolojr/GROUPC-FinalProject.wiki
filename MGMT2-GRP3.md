@@ -16,5 +16,5 @@ The ubuntu images provided use netplan for networking. To configure networking o
 ## Ansible
 MGMT2 will act as our Ansible controller:
 1. Run ```sudo apt install ansible sshpass python3-paramiko```
-2. On each machine create a sudo user name `deployer`
+2. On each machine create a sudo user named `deployer`
 3. On each machine create a file in /etc/sudoers.d/sys265
