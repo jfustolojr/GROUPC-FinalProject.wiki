@@ -12,3 +12,8 @@ hostnamectl hostname MGMT2-GRP3
 ### Networking
 The ubuntu images provided use netplan for networking. To configure networking on MGMT2, use the sample provided [here](https://github.com/jfustolojr/GROUPC-FinalProject/blob/main/samples/netplan_config).
   * Note: Change the IP address to ```172.16.1.18``` and remember to use ```netplan apply``` to finalize configuration.
+
+## Ansible
+MGMT2 will act as our Ansible controller:
+1. Run ```sudo apt install ansible sshpass python3-paramiko```
+2. On each machine create a file in /etc/sudoers.d/sys265
