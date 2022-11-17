@@ -6,7 +6,7 @@ Welcome to the GROUPC-FinalProject wiki!
 
 ### Usernames and Passwords for Computer Accounts
 
-!! Domain Admin account: User=DA-GRP3 Pass=DomainAdmin321!
+**Domain Admin account:** User=DA-GRP3 Pass=DomainAdmin321!
 
 DC1-GRP3: User=Administrator Pass=Admin321!
 
