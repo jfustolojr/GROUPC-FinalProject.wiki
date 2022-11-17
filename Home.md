@@ -8,6 +8,8 @@ Welcome to the GROUPC-FinalProject wiki!
 
 Domain Admin: User=DA-GRP3 Pass=DomainAdmin321!
 
+Ansible: User=deployer Pass=deployer
+
 DC1/2-GRP3: User=Administrator Pass=Admin321!
 
 MGMT1-GRP3: User=Administrator Pass=Admin321!
