@@ -4,6 +4,7 @@ First, create a new, named admin user by completing the following:
 2. Enter the password when prompted.
 3. Either fill out the requested personal information, or leave blank.
 4. ```usermod -aG sudo grp3``` - Gives the user root privileges.
+
 Also, change the hostname using:
 ```bash
 hostnamectl hostname DHCP2-GRP3
