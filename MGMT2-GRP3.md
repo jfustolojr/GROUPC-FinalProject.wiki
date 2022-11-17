@@ -19,3 +19,12 @@ MGMT2 will act as our Ansible controller:
 2. On each machine create a sudo user named `deployer`
 3. On each machine create a file in /etc/sudoers.d/sys265
 4. To this file add ```deployer     ALL=(ALL)     NOPASSWD: ALL```
+
+
+### RSA Keypair
+1. As the deployer user on MGMT2, create an RSA keypair
+2. ```ssh-keygen -t rsa -C "sys265"```
+3. Enter the passphrase ```ansible```
+4. Run ```eval $(ssh-agent)```
+5. Run ```ssh-add -t 14400```
+6. Run ```ssh-copy-id deployer@UTIL-GRP3```
