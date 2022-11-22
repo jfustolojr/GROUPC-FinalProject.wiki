@@ -24,3 +24,17 @@ Then we can begin configuring DHCP by editing the dhcpd config file located at `
 2. Restart the DHCP service with ```systemctl restart isc-dhcp-server```
 3. Check the status of the DHCP service with ```systemctl status isc-dhcp-server```
     * If the status shows a failure, use ```journalctl -u isc-dhcp-server``` to read the logs and debug.
+## SSH Config
+We want to use MGMT2 to configure each box using SSH without passwords. To accomplish this, on MGMT2:
+1. Create the SSH RSA key using: ```ssh-keygen -t rsa -b 4096```
+2. Transfer it to DHCP1's authorized keys with: ```ssh-copy-id grp3@172.16.1.10```
+
+Then, on DHCP1, edit the file ```/etc/ssh/sshd_config:```
+```bash
+# Change the following line at the end of the file
+PermitPasswordLogin no
+# Then add underneath it
+ChallengeResponseAuthentication no
+PermitRootLogin no
+```
+Finally, restart ssh with ```sudo systemctl restart sshd``` and attempt a login with MGMT2. It should login without asking for a password.
