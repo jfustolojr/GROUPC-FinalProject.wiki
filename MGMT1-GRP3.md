@@ -21,3 +21,17 @@ For a more streamlined management process, we will add DC1-GRP3 and DC2-GRP3 to 
 1. Search for and open Server Manager (if not already open)
 2. In the top-right, select Manage > Add Servers
 3. Add both Domain Controllers by hostname ```DC-GRP3``` and ```DC2-GRP3```
+
+## Creating A Linux Domain Admin
+1. Create a new security group on the domain by selecting the AD Server and navigating to "Active Directory Users and Computers"
+2. Under Users, right-click and select "New Group"
+3. Name the group linux-admins
+
+Then, on the Linux machine:
+1. Edit /etc/sudoers by entering the command ```visudo``` as root.
+2. Add the following line to the end of the file:
+
+```bash
+%GRP3.local\\linux-admins ALL=(ALL) ALL
+```
+Any users added to the linux-admins group should now be able to elevate to root.
