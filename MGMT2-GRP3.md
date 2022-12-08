@@ -35,26 +35,26 @@ MGMT2 will act as our Ansible controller:
 ```
 ---
 - name: Install tree apt package
- hosts: all
- become: true
- tasks:
- - name: Install tree package
- apt:
- name: tree
- state: present
+  hosts: all
+  become: true
+  tasks:
+   - name: Install tree package
+     apt:
+       name: tree
+       state: present
 ```
 
 ### Install Tree yum package
 ```
 ---
 - name: Install tree yum package
- hosts: all
- become: true
- tasks:
- - name: Install tree package
- yum:
- name: tree
- state: present
+  hosts: all
+  become: true
+  tasks:
+   - name: Install tree package
+     yum:
+       name: tree
+       state: present
 ```
 
 ### Add Linux local user
