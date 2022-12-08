@@ -43,3 +43,45 @@ MGMT2 will act as our Ansible controller:
  name: tree
  state: present
 ```
+
+### Install Tree yum package
+```
+---
+- name: Install tree yum package
+ hosts: all
+ become: true
+ tasks:
+ - name: Install tree package
+ yum:
+ name: tree
+ state: present
+```
+
+### Add Linux local user
+```
+---
+- name: Add new local user
+ hosts: all
+ become: true
+ tasks:
+ - name: Create new local user
+ user:
+ name: "{{ username }}"
+ password: "{{ password }}"
+ state: present
+```
+
+### Add Windows Domain User
+```
+---
+- name: Add Windows domain user
+ hosts: windows
+ become: true
+ tasks:
+ - name: Create domain user
+ win_domain_user:
+ name: "{{ user_name }}"
+ password: "{{ user_password }}"
+ state: present
+ groups: "Domain users"
+```
