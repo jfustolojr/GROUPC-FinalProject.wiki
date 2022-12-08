@@ -80,8 +80,11 @@ MGMT2 will act as our Ansible controller:
  tasks:
  - name: Create domain user
  win_domain_user:
- name: "{{ user_name }}"
- password: "{{ user_password }}"
+ name: "{{ username }}"
+ password: "{{ password }}"
  state: present
  groups: "Domain users"
 ```
+
+### How to pass variables
+```ansible-playbook playbook.yml -e "username=newuser password=newpassword"```
