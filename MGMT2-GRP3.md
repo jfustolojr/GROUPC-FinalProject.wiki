@@ -28,3 +28,18 @@ MGMT2 will act as our Ansible controller:
 4. Run ```eval $(ssh-agent)```
 5. Run ```ssh-add -t 14400```
 6. Run ```ssh-copy-id deployer@UTIL-GRP3```
+
+## Playbooks
+
+### Install Tree apt-package
+```
+---
+- name: Install tree apt package
+ hosts: all
+ become: true
+ tasks:
+ - name: Install tree package
+ apt:
+ name: tree
+ state: present
+```
