@@ -56,32 +56,3 @@ MGMT2 will act as our Ansible controller:
        name: tree
        state: present
 ```
-
-### Add Linux local user
-```
----
-- name: Add new local user
- hosts: all
- become: true
- tasks:
- - name: Create new local user
- user:
- name: "Ansible-User"
- password: "P@ssword!"
- state: present
-```
-
-### Add Windows Domain User
-```
----
-- name: Add Windows domain user
- hosts: windows
- become: true
- tasks:
- - name: Create domain user
- win_domain_user:
- name: "Ansible-User"
- password: "P@ssword!"
- state: present
- groups: "Domain users"
-```
