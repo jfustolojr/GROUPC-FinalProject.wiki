@@ -2,6 +2,9 @@ Welcome to the GROUPC-FinalProject wiki!
 ***
 ## [RVTM](https://github.com/jfustolojr/GROUPC-FinalProject/wiki/RVTM---Requirements-Verification-Traceability-Matrix)
 
+## Network Diagram
+![See "Milestone 3 Network Diagram in files](https://github.com/jfustolojr/GROUPC-FinalProject/blob/main/Milestone%203%20Network%20Diagram.png)
+
 ## Important Information
 
 ### Usernames and Passwords for Computer Accounts
