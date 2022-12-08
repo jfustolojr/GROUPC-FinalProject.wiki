@@ -26,3 +26,5 @@ DHCP1/2-GRP3: User=grp3 Pass=Admin321!
 MGMT2-GRP3: User=grp3 Pass=Admin321!
 
 Docker: User=grp3 Pass=Admin321!
+
+Win1 and Win2: User=Administrator Pass=Admin321!
