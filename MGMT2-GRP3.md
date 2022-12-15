@@ -34,31 +34,31 @@ MGMT2 will act as our Ansible controller:
 ### Install Tree apt-package
 ```
 ---
-- hosts: ubuntu
-  remote_user: deployer
-  become: yes
-  become_method: sudo
-  gather_facts: no
-  connection: ssh
+- name: Ansible Apt
+  hosts: ubuntu
+  become: true
   tasks:
-   - name: Install the latest version of Tree
-     apt:
-       name: tree
-       state: latest
+  - apt:
+     upgrade: dist
+  - apt:
+     name: "*"
+     state: latest
+  - apt:
+     name: tree
+     state: latest
 ```
 
 ### Install Tree yum package
 ```
 ---
-- hosts: centos
-  remote_user: deployer
-  become: yes
-  become_method: sudo
-  gather_facts: no
-  connection: ssh
+- name: Ansible Yum
+  hosts: centos
+  become: true
   tasks:
-   - name: Install the latest version of Tree
-     yum:
-       name: tree
-       state: latest
+  - yum:
+      name: '*'
+      state: latest
+  - yum:
+      name: tree
+      state: latest
 ```
