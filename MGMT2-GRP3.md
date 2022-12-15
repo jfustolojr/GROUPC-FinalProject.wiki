@@ -32,6 +32,7 @@ MGMT2 will act as our Ansible controller:
 ## Playbooks
 
 ### Install Tree apt-package
+```
 ---
 - hosts: ubuntu
   remote_user: deployer
@@ -44,6 +45,7 @@ MGMT2 will act as our Ansible controller:
      apt:
        name: Tree
        state: latest
+```
 
 ### Install Tree yum package
 ```
