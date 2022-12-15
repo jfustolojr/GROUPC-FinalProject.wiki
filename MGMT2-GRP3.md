@@ -61,3 +61,16 @@ MGMT2 will act as our Ansible controller:
       name: tree
       state: latest
 ```
+
+### Create Linux user
+```
+- hosts: ubuntu
+  user: deployer
+  become: true
+  gather_facts: no
+  vars:
+    password: $6$S2W38Fc2$8zDTu7rQtnfQmMukLnxsNR2qpwjaXiTbEIfiC7puk/MZQadaEMgFqhnEY1sGkwKT0EvioNAUREaB2txtgtLDb0
+ 
+  tasks:
+    - user: name=GRP3-TEST password={{password}} shell="/bin/bash"
+```
