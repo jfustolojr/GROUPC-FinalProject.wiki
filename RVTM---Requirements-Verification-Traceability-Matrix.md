@@ -12,5 +12,5 @@
 | 10 | Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share. | [16](https://github.com/jfustolojr/GROUPC-FinalProject/blob/main/RVTM%20Images/GP%20Mount%20DFS.png), [17](https://github.com/jfustolojr/GROUPC-FinalProject/blob/main/RVTM%20Images/GP%20Enable%20Roaming.png), [18](https://github.com/jfustolojr/GROUPC-FinalProject/blob/main/RVTM%20Images/DFS%20File%20Syncing.png), [19](https://github.com/jfustolojr/GROUPC-FinalProject/blob/main/RVTM%20Images/DA%20Roaming%20Profile.png)
 | 11 | Use Ansible to install an apt-package. | [20](https://github.com/jfustolojr/GROUPC-FinalProject/blob/main/RVTM%20Images/ANSIBLE-APT.png) |
 | 12 | Use Ansible to install a yum package. | [21](https://github.com/jfustolojr/GROUPC-FinalProject/blob/main/RVTM%20Images/ANSIBLE-YUM.png) |
-| 13 | Use Ansible to add a new Linux local user can be an SSH user or one with a password. |
+| 13 | Use Ansible to add a new Linux local user can be an SSH user or one with a password. | [22](https://github.com/jfustolojr/GROUPC-FinalProject/blob/main/RVTM%20Images/ANSIBLE-LINUX-USER.png), [23](https://github.com/jfustolojr/GROUPC-FinalProject/blob/main/RVTM%20Images/LINUX-USER-CAT.png) |
 | 14 | Use Ansible to add a new Windows domain user. |
