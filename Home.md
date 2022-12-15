@@ -2,6 +2,28 @@ Welcome to the GROUPC-FinalProject wiki!
 ***
 ## [RVTM](https://github.com/jfustolojr/GROUPC-FinalProject/wiki/RVTM---Requirements-Verification-Traceability-Matrix)
 
+## Division of Labor
+### Milestone 1
+| Group Member | Tasks Completed |
+| -- | -- |
+| Joe | FW/Routing, MGMT1 Configuration, RVTM/Network Diagram |
+| Jibreel | Primary AD Server, Device Networking |
+| Nico | Backup AD Server, Windows Workstations Domain Join |
+
+### Milestone 2
+| Group Member | Tasks Completed |
+| -- | -- |
+| Joe | Both devices in Redundant DHCP, linux-admins OU to sudo, RVTM/Network Diagram  |
+| Jibreel | MGMT02, Util Domain Join |
+| Nico | Ansible Configuration |
+
+### Milestone 3
+| Group Member | Tasks Completed |
+| -- | -- |
+| Joe | DFS w/ Roaming Profiles, RVTM/Network Diagram |
+| Jibreel | Docker Config and Deployment, Group Policies |
+| Nico | Ansible Config and Deployment |
+
 ## Network Diagram
 ![See "Milestone 3 Network Diagram in files](https://github.com/jfustolojr/GROUPC-FinalProject/blob/main/Milestone%203%20Network%20Diagram.png)
 
