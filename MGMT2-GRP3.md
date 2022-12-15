@@ -37,9 +37,8 @@ MGMT2 will act as our Ansible controller:
 - name: Ansible Apt
   hosts: ubuntu
   become: true
+  gather_facts: no
   tasks:
-  - apt:
-     upgrade: dist
   - apt:
      name: "*"
      state: latest
