@@ -43,7 +43,7 @@ MGMT2 will act as our Ansible controller:
   tasks:
    - name: Install the latest version of Tree
      apt:
-       name: Tree
+       name: tree
        state: latest
 ```
 
